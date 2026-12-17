@@ -25,4 +25,3 @@ android.build_tools_version = 35.0.0
 [buildozer]
 log_level = 2
 warn_on_root = 1
-
