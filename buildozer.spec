@@ -1,4 +1,3 @@
-
 [app]
 
 title = Belka HD Helper
